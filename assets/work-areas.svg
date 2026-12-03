@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" role="img" aria-labelledby="title">
+  <title id="title">Machine learning, computer vision and engineering</title>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <g>
+      <rect x="1" y="1" width="294" height="145" rx="16" fill="#e9f6f4" stroke="#c5e7e2"/>
+      <path d="M22 51h12l8-17 9 9 12-20" fill="none" stroke="#087e78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="63" cy="23" r="4" fill="#087e78"/>
+      <text x="22" y="91" font-size="24" font-weight="700" fill="#143840">Machine learning</text>
+      <text x="22" y="119" font-size="17" fill="#305454">Controlled experiments and analysis</text>
+    </g>
+    <g transform="translate(312)">
+      <rect x="1" y="1" width="294" height="145" rx="16" fill="#edf4ff" stroke="#cddff7"/>
+      <path d="M23 32v-9h9m22 0h9v9m0 15v9h-9m-22 0h-9v-9" fill="none" stroke="#2566ad" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="43" cy="39.5" r="7" fill="#2566ad"/>
+      <text x="22" y="91" font-size="24" font-weight="700" fill="#193a67">Computer vision</text>
+      <text x="22" y="119" font-size="17" fill="#345477">Image features and perception</text>
+    </g>
+    <g transform="translate(624)">
+      <rect x="1" y="1" width="294" height="145" rx="16" fill="#f2edfb" stroke="#e1d6f5"/>
+      <path d="M24 54h39M31 51l12-19 13 6m-13-6 5-10" fill="none" stroke="#7351a2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="43" cy="32" r="5" fill="#7351a2"/>
+      <text x="22" y="91" font-size="24" font-weight="700" fill="#49346e">Engineering</text>
+      <text x="22" y="119" font-size="17" fill="#594774">Robotics and full-stack systems</text>
+    </g>
+  </g>
+</svg>
