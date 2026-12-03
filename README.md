@@ -1,48 +1,31 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Welcome%20to%20kings-ty's%20GitHub&fontSize=40)
+# Hi, I'm Leo
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=Hi+there!+I'm+Leo+(kings-ty);Full-stack+Dev+turned+Roboticist;Welcome+to+my+GitHub!">
-  </a>
-</p>
+My work focuses on **computer vision, machine learning research engineering, and robotic perception**. I build reproducible PyTorch experiments to investigate how training data and learning rules affect model behaviour. My background includes four years of professional full-stack development and studies at King's College London.
 
----
+## Current research
 
-### 👨‍💻 About Me
-- 🎓 **Education:** Student at **King's College London**
-- 🤖 **Focus:** Currently pivoting into **Robotics Vision** and **Machine Learning**
-- 🛠 **Experience:** 4 years of professional **Full-stack Development**
-- 💬 **Ask me about:** Web architecture, Python optimization, or the future of AI in robotics
+### Data efficiency and feature representation in Open Images V7
 
----
+I built and audited a 150,000-image training pool for 18-class multi-label classification, then compared training cohorts of 1,000–50,000 images. The study covers label-aware selection, supervision-density ablation, ResNet-18 fine-tuning, and layer-wise analysis using cosine similarity, CKA, PCA, and Grad-CAM.
 
-### 🚀 Projects & Portfolio
+At 10,000 images, label-aware selection raised mean official validation mAP from **82.03% to 83.35%** across three training seeds. At 1,000 images, validation mAP decreased slightly. The repository includes the configurations, cohort fingerprints, result tables, and code used to generate the figures.
 
-| Project | Preview | Description | Link |
-| :--- | :---: | :--- | :--- |
-| **🚇 TY Land** | ![TFL](https://img.shields.io/badge/TFL-London-red?style=for-the-badge&logo=london-underground&logoColor=white) | **TFL&Google map** style Interactive server | [**Visit App ↗️**](https://ty-land-front-ekf9aje8are6ege0.norwayeast-01.azurewebsites.net/) |
-| **⚓ Submarine Monitor** | ![Submarine](https://img.shields.io/badge/System-Monitor-blue?style=for-the-badge&logo=target&logoColor=white) | Submarine monitoring | [**Visit App ↗️**](https://submarine-monitor-c2gagef0fvffa4c7.norwayeast-01.azurewebsites.net) |
-| **📝 Word Recording** | ![Wordbook](https://img.shields.io/badge/Wordbook-green?style=for-the-badge&logo=google-cloud&logoColor=white) | Word and Sentence recording app | [**Visit App ↗️**](https://wordrecording-85020.web.app/) |
+[Open Images research and reproducibility guide](https://github.com/kings-ty/Data-Centric-Machine-Learning---Neural-Representation-Analysis)
 
----
+### Prospective configuration on CIFAR-10
 
-### 🛠 Tech Stack
+An independent PyTorch reproduction studying how prospective configuration and backpropagation respond to changes in the output activation and the number of inner updates. I compared paired learning curves and measured the accuracy–training-time trade-off across configurations.
 
-| Category | Tools & Languages |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
+[Prospective configuration study](https://github.com/kings-ty/prospective-configuration-study)
 
----
+## Selected engineering projects
 
-### 📊 My Coding Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kings-ty&theme=tokyonight&area=true&hide_border=true" width="100%" alt="Leo's Activity Graph" />
-</p>
+| Project | What I built |
+| --- | --- |
+| [FeatureVerity](https://github.com/kings-ty/FeatureVerity-in-Multimodal-Features) | A Python library for checking the units, distributions, missingness, and alignment of measured multimodal features before downstream use. |
+| [Edge AV Fusion](https://github.com/kings-ty/edge-av-fusion) | An audio-first perception pipeline for vehicle detection near a robot blind spot, spanning ESP32 capture, Jetson ingestion, stereo direction estimation, a TensorRT classifier, and ROS 2 interfaces. |
+| [Robotics gRPC SDK Demo](https://github.com/kings-ty/Taeyeong-robot-grpc-demo-test) | A C++ gRPC server and Python client for simulated robot control and telemetry, with a separate optional Drake arm example. |
 
-<p align="center">  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kings-ty&theme=radical&hide_border=true" height="180" />
-</p>
+**Tools I use** · Python, PyTorch, OpenCV, SQL, Slurm, C++, ROS 2, TensorRT, and TypeScript.
 
-![footer](https://capsule-render.vercel.app/api?section=footer&type=waving&color=gradient)
+Earlier applications include [TY Land](https://ty-land-front-ekf9aje8are6ege0.norwayeast-01.azurewebsites.net/), [Submarine Monitor](https://submarine-monitor-c2gagef0fvffa4c7.norwayeast-01.azurewebsites.net), and [Word Recording](https://wordrecording-85020.web.app/).
