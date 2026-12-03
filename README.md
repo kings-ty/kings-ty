@@ -1,8 +1,14 @@
 # Hi, I'm Leo
 
+![Leo’s research profile in machine learning and computer vision](assets/profile-banner.svg)
+
 My work focuses on **computer vision, machine learning research engineering, and robotic perception**. I build reproducible PyTorch experiments to investigate how training data and learning rules affect model behaviour. My background includes four years of professional full-stack development and studies at King's College London.
 
 ## Current research
+
+| Data efficiency and representation | Learning dynamics and compute |
+| :---: | :---: |
+| [![Open Images validation mAP across cohort sizes and epoch budgets](https://raw.githubusercontent.com/kings-ty/Data-Centric-Machine-Learning---Neural-Representation-Analysis/main/figures/03-efficiency.svg)](https://github.com/kings-ty/Data-Centric-Machine-Learning---Neural-Representation-Analysis) | [![Prospective configuration and backpropagation accuracy and runtime comparison](https://raw.githubusercontent.com/kings-ty/prospective-configuration-study/HEAD/results/final_summary/overview.png)](https://github.com/kings-ty/prospective-configuration-study) |
 
 ### Data efficiency and feature representation in Open Images V7
 
@@ -26,6 +32,11 @@ An independent PyTorch reproduction studying how prospective configuration and b
 | [Edge AV Fusion](https://github.com/kings-ty/edge-av-fusion) | An audio-first perception pipeline for vehicle detection near a robot blind spot, spanning ESP32 capture, Jetson ingestion, stereo direction estimation, a TensorRT classifier, and ROS 2 interfaces. |
 | [Robotics gRPC SDK Demo](https://github.com/kings-ty/Taeyeong-robot-grpc-demo-test) | A C++ gRPC server and Python client for simulated robot control and telemetry, with a separate optional Drake arm example. |
 
-**Tools I use** · Python, PyTorch, OpenCV, SQL, Slurm, C++, ROS 2, TensorRT, and TypeScript.
+![Python](https://img.shields.io/badge/Python-173454?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-087e78?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-2566ad?style=flat-square&logo=opencv&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-7351a2?style=flat-square&logo=ros&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-173454?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2566ad?style=flat-square&logo=typescript&logoColor=white)
 
 Earlier applications include [TY Land](https://ty-land-front-ekf9aje8are6ege0.norwayeast-01.azurewebsites.net/), [Submarine Monitor](https://submarine-monitor-c2gagef0fvffa4c7.norwayeast-01.azurewebsites.net), and [Word Recording](https://wordrecording-85020.web.app/).
